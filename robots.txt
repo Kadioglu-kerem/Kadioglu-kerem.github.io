@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kadioglu-kerem.github.io/sitemap.xml
