@@ -1,32 +1,32 @@
-# Kerem Kadıoğlu — portfolio
+# Kerem Kadıoğlu — personal website
 
-A personal portfolio for industrial engineering, data science and optimization.
+[Visit the website](https://kadioglu-kerem.github.io/).
 
-**Website:** [kadioglu-kerem.github.io](https://kadioglu-kerem.github.io/)
+A bilingual CV website with separate pages for education and internships, projects, skills, recognition, interests and contact. The content follows Kerem’s supplied CV and selected public profile details.
 
-## Run locally
+## Local preview
 
 ```sh
 python3 -m http.server 8770
 ```
 
-Open `http://localhost:8770/`. The website is static HTML, CSS and JavaScript; it has no build step or package dependencies.
+Open `http://localhost:8770/`. Static HTML, CSS and JavaScript; no dependencies or build step.
 
-## Content and interactions
+## Features
 
-- English and Turkish, with a browser-local language preference and direct `?lang=en` / `?lang=tr` links.
-- Two project case studies, experience, education, skills, activities and contact links grounded in the supplied CV.
-- An illustrative routing study using fixed synthetic coordinates, nearest-neighbour construction and 2-opt improvement. Its computed distances and percentage change describe this illustration, rather than UPS operational performance.
-- Accessible project dialogs, keyboard-operated skill tabs, reduced-motion support and clipboard feedback.
+- Turkish and English; remembers the visitor’s language locally. Direct `?lang=tr` and `?lang=en` links also work.
+- Keyboard-operated profile, skills and interest tabs; native expandable project and internship details.
+- Email, phone, GitHub and LinkedIn links, clipboard feedback and a two-page English CV download.
+- Responsive layout, visible keyboard focus, reduced-motion support and subtle pointer response on compatible devices.
 
-The shared NASA project and the existing [Field Shift website](https://kadioglu-kerem.github.io/field-shift/) are separate projects.
+The six sections appear in this order: education, projects, skills, recognition, interests and contact. A photo gallery can be added when real photographs are available.
 
-## Publication
+The [Field Shift website](https://kadioglu-kerem.github.io/field-shift/) and its project source are separate from this personal website.
 
-GitHub Pages serves the `main` branch from the repository root. `.nojekyll` keeps the static output intact.
+## Files and hosting
 
-## Design and attribution
+`portfolio.css` defines the design, `portfolio.js` handles interactions, `portfolio-i18n.js` stores both language dictionaries and `language-init.js` selects the language before rendering. GitHub Pages publishes the `main` branch from the repository root. `.nojekyll` preserves the static files.
 
-Design review used [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill), with web-appropriate guidance on hierarchy, type, motion and accessibility. The portfolio uses original SVG illustrations and browser-native interface elements.
+## Type and artwork
 
-Imperial Valley context image: NASA / Ross Walter, via [NASA's HLS vegetation indices page](https://science.nasa.gov/mission/landsat/hls-vegetation-indices/).
+Lora headings and DM Sans body text are hosted locally. Their SIL Open Font License files are included in `assets/`. Icons, lettermarks and the basketball illustration are original SVG artwork. No stock portraits or placeholder photographs are used.

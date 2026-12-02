@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script src="language-init.js"></script>
+    <title data-i18n="page.skills.title">Kerem Kadıoğlu — Skills</title>
+    <meta
+      name="description"
+      content="Programming, analytical methods and engineering tools."
+      data-i18n-attr="content:page.skills.description"
+    />
+    <meta name="theme-color" content="#eee5d8" />
+    <meta
+      property="og:title"
+      content="Kerem Kadıoğlu — Skills"
+      data-i18n-attr="content:page.skills.title"
+    />
+    <meta
+      property="og:description"
+      content="Programming, analytical methods and engineering tools."
+      data-i18n-attr="content:page.skills.description"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://kadioglu-kerem.github.io/skills.html"
+    />
+    <meta
+      property="og:image"
+      content="https://kadioglu-kerem.github.io/assets/og-profile.png"
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://kadioglu-kerem.github.io/skills.html" />
+    <link
+      rel="alternate"
+      hreflang="tr"
+      href="https://kadioglu-kerem.github.io/skills.html?lang=tr"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://kadioglu-kerem.github.io/skills.html?lang=en"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+    <link
+      rel="preload"
+      href="assets/lora.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/dm-sans-regular.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+    <script src="portfolio.js" defer></script>
+    <script src="portfolio-i18n.js" defer></script>
+  </head>
+  <body data-page="skills">
+    <a class="skip" href="#main"
+      ><span data-i18n="common.skip">Skip to content</span></a
+    >
+    <header class="site-header">
+      <div class="nav-shell">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Kerem Kadıoğlu, home"
+          data-i18n-attr="aria-label:common.home"
+          ><span class="brand-symbol" aria-hidden="true">K<span>k</span></span
+          ><span class="brand-name"
+            >Kerem <span class="brand-surname">Kadıoğlu</span></span
+          ></a
+        >
+        <nav
+          class="main-nav"
+          id="main-nav"
+          aria-label="Main navigation"
+          data-i18n-attr="aria-label:nav.label"
+        >
+          <a href="education.html"
+            ><span data-i18n="nav.education">Education</span></a
+          ><a href="projects.html"
+            ><span data-i18n="nav.projects">Projects</span></a
+          ><a href="skills.html" aria-current="page"
+            ><span data-i18n="nav.skills">Skills</span></a
+          ><a href="recognition.html"
+            ><span data-i18n="nav.recognition">Recognition</span></a
+          ><a href="interests.html"
+            ><span data-i18n="nav.interests">Interests</span></a
+          ><a href="contact.html"
+            ><span data-i18n="nav.contact">Contact</span></a
+          >
+        </nav>
+        <div class="header-actions">
+          <div
+            class="language-switch"
+            role="group"
+            aria-label="Language"
+            data-i18n-attr="aria-label:language.label"
+          >
+            <button
+              type="button"
+              data-language="tr"
+              lang="tr"
+              aria-label="Türkçe"
+              aria-pressed="false"
+            >
+              TR</button
+            ><button
+              type="button"
+              data-language="en"
+              lang="en"
+              aria-label="English"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+          </div>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation"
+            data-i18n-attr="aria-label:nav.open"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <div class="page-heading container" data-reveal>
+        <a class="breadcrumb" href="index.html"
+          ><span data-i18n="common.profile">Kerem’s profile</span></a
+        >
+        <h1 data-i18n="page.skills.heading">Skills</h1>
+        <p data-i18n="page.skills.intro" class="page-intro">
+          Programming, analytical methods and engineering tools.
+        </p>
+      </div>
+      <div class="page-body container">
+        <div class="skills-board" data-reveal>
+          <div class="tab-module" data-tab-group="skills">
+            <div
+              class="tab-list"
+              role="tablist"
+              aria-label="skills"
+              data-i18n-attr="aria-label:skills.tabLabel"
+            >
+              <button
+                data-i18n="skills.dataTab"
+                type="button"
+                role="tab"
+                id="skills-tab-data"
+                aria-controls="skills-panel-data"
+                aria-selected="true"
+                tabindex="0"
+                data-tab="data"
+              >
+                Data &amp; AI</button
+              ><button
+                data-i18n="skills.optimizationTab"
+                type="button"
+                role="tab"
+                id="skills-tab-optimization"
+                aria-controls="skills-panel-optimization"
+                aria-selected="false"
+                tabindex="-1"
+                data-tab="optimization"
+              >
+                Optimization</button
+              ><button
+                data-i18n="skills.toolsTab"
+                type="button"
+                role="tab"
+                id="skills-tab-tools"
+                aria-controls="skills-panel-tools"
+                aria-selected="false"
+                tabindex="-1"
+                data-tab="tools"
+              >
+                Tools
+              </button>
+            </div>
+            <div class="tab-content">
+              <section
+                class="tab-panel"
+                id="skills-panel-data"
+                role="tabpanel"
+                aria-labelledby="skills-tab-data"
+                tabindex="0"
+              >
+                <h3 data-i18n="skills.dataTitle">Data and AI</h3>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.programming">Programming</h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.programming.item1">Python</li>
+                    <li data-i18n="skills.programming.item2">NumPy</li>
+                    <li data-i18n="skills.programming.item3">pandas</li>
+                    <li data-i18n="skills.programming.item4">SQL</li>
+                    <li data-i18n="skills.programming.item5">R</li>
+                    <li data-i18n="skills.programming.item6">C</li>
+                  </ul>
+                </div>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.statistics">Data &amp; statistics</h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.statistics.item1">
+                      Machine learning
+                    </li>
+                    <li data-i18n="skills.statistics.item2">
+                      Regression analysis
+                    </li>
+                    <li data-i18n="skills.statistics.item3">ANOVA</li>
+                    <li data-i18n="skills.statistics.item4">
+                      K-means clustering
+                    </li>
+                  </ul>
+                </div>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.ai">AI-assisted development</h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.ai.item1">Prompt engineering</li>
+                    <li data-i18n="skills.ai.item2">Codex</li>
+                    <li data-i18n="skills.ai.item3">
+                      Iterative coding &amp; debugging
+                    </li>
+                  </ul>
+                </div>
+              </section>
+              <section
+                class="tab-panel"
+                id="skills-panel-optimization"
+                role="tabpanel"
+                aria-labelledby="skills-tab-optimization"
+                tabindex="0"
+              >
+                <h3 data-i18n="skills.optimizationTitle">Optimization</h3>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.methods">Optimization methods</h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.methods.item1">
+                      Vehicle routing problems
+                    </li>
+                    <li data-i18n="skills.methods.item2">Metaheuristics</li>
+                    <li data-i18n="skills.methods.item3">Tabu Search</li>
+                    <li data-i18n="skills.methods.item4">Google OR-Tools</li>
+                  </ul>
+                </div>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.simulation">
+                    Modeling &amp; simulation
+                  </h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.simulation.item1">GAMS</li>
+                    <li data-i18n="skills.simulation.item2">LINGO</li>
+                    <li data-i18n="skills.simulation.item3">Arena</li>
+                  </ul>
+                </div>
+              </section>
+              <section
+                class="tab-panel"
+                id="skills-panel-tools"
+                role="tabpanel"
+                aria-labelledby="skills-tab-tools"
+                tabindex="0"
+              >
+                <h3 data-i18n="skills.toolsTitle">Tools</h3>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.engineering">Engineering tools</h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.engineering.item1">MATLAB</li>
+                    <li data-i18n="skills.engineering.item2">Minitab</li>
+                    <li data-i18n="skills.engineering.item3">SAP</li>
+                    <li data-i18n="skills.engineering.item4">AutoCAD</li>
+                  </ul>
+                </div>
+                <div class="skill-block">
+                  <h2 data-i18n="skills.documentation">
+                    Workflow &amp; documentation
+                  </h2>
+                  <ul class="skill-items">
+                    <li data-i18n="skills.documentation.item1">Git / GitHub</li>
+                    <li data-i18n="skills.documentation.item2">
+                      Microsoft Office
+                    </li>
+                    <li data-i18n="skills.documentation.item3">LaTeX</li>
+                  </ul>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <section class="language-board" data-reveal>
+          <h2 data-i18n="skills.languages">Languages</h2>
+          <div class="language-grid">
+            <div>
+              <h3 data-i18n="skills.turkish">Turkish</h3>
+              <p data-i18n="skills.native">Native</p>
+            </div>
+            <div>
+              <h3 data-i18n="skills.englishLanguage">English</h3>
+              <p>IELTS 7.0</p>
+            </div>
+            <div>
+              <h3 data-i18n="skills.german">German</h3>
+              <p data-i18n="skills.elementary">Elementary</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <nav
+      class="page-pagination container"
+      aria-label="Continue exploring"
+      data-i18n-attr="aria-label:common.continue"
+    >
+      <a href="projects.html"
+        ><span data-i18n="common.previous" class="pager-label">Previous</span
+        ><span data-i18n="nav.projects">Projects</span></a
+      ><a href="recognition.html"
+        ><span data-i18n="common.next" class="pager-label">Next</span
+        ><span data-i18n="nav.recognition">Recognition</span></a
+      >
+    </nav>
+    <footer class="site-footer container">
+      <p>© 2026 Kerem Kadıoğlu</p>
+      <div>
+        <a href="mailto:keremkadioglu9@gmail.com"
+          ><span data-i18n="common.email">Email</span></a
+        ><a
+          href="https://github.com/Kadioglu-kerem"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        ><a
+          href="https://www.linkedin.com/in/kerem-kad%C4%B1o%C4%9Flu-7b802330a/"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
+      </div>
+    </footer>
+    <span
+      class="sr-only"
+      id="language-status"
+      role="status"
+      aria-live="polite"
+    ></span>
+  </body>
+</html>
